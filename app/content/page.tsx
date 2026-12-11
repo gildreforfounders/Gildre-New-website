@@ -43,6 +43,14 @@ const categories = [
 
 const featured = [
   {
+    title: "Nathan Woo: The Excel Guy Who Watched a Coworker Do His Week of Work in 3 Seconds and Built a Company to Fix What That Revealed",
+    category: "Fintech",
+    readTime: "8 min read",
+    excerpt:
+      "Nathan Woo was the Excel expert at Northrop Grumman. Then he joined SaaS, watched a coworker run Python in two seconds, was sent to find the errors in it, and found the errors in his own work instead. He spent the next five years building what he could not unsee.",
+    href: "/blog/nathan-woo-finance-ai-python-northrop-grumman",
+  },
+  {
     title: "Adina Maynard: From 15 Years as an Oncology Nurse to Founding Cadywampus, the Brain Game Built to Fight Dementia",
     category: "Health Tech",
     readTime: "13 min read",
