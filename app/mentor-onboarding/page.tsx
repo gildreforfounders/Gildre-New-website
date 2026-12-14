@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-const WELCOME_CHECKLIST_URL = "#"; // TODO: replace with Welcome Checklist link
+const WELCOME_CHECKLIST_URL = "/mentor-agreement";
 const CIRCLE_URL = "https://gildre.circle.so";
 const EVENTS_URL = "/membership";
 
