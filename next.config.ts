@@ -43,6 +43,9 @@ const nextConfig: NextConfig = {
       { source: "/foundergrowthguide", destination: "/guides/how-to-use-customer-feedback-build-product",  permanent: true },
       { source: "/kickingoffpreseed",  destination: "/guides/pre-seed-fundraising-playbook",               permanent: true },
       { source: "/sdrteam",            destination: "/guides/building-high-performing-sdr-team",           permanent: true },
+      // Agreement URL aliases (no-hyphen variants shared externally)
+      { source: "/mentoragreement",     destination: "/mentor-agreement",                                    permanent: false },
+      { source: "/referralagreement",   destination: "/referral-agreement",                                  permanent: false },
       // Page aliases
       { source: "/founder",             destination: "/content",                                             permanent: true },
       { source: "/faq",                 destination: "/#faq",                                                permanent: true },

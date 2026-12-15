@@ -43,6 +43,17 @@ export async function POST(req: NextRequest) {
       };
       break;
 
+    case "referralagreement":
+      subject = `[Gildre] Referral Agreement Signed — ${fields.firstName} ${fields.lastName}`;
+      emailFields = {
+        Name: `${fields.firstName} ${fields.lastName}`,
+        Email: fields.email,
+        "Date Acknowledged": fields.date,
+        Agreed: "Yes",
+        Submitted: fields.timestamp,
+      };
+      break;
+
     case "contact":
       subject = `[Gildre Contact] ${fields.subject} — ${fields.firstName} ${fields.lastName}`;
       emailFields = {
