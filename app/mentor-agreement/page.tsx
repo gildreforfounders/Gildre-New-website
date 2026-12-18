@@ -2,8 +2,6 @@
 
 import { useState } from "react";
 
-export const metadata = undefined; // handled via head below
-
 const agreementSections = [
   {
     title: "1. Services",
