@@ -1,18 +1,21 @@
 import { NextRequest, NextResponse } from "next/server";
+import { Resend } from "resend";
 
-const WEB3FORMS_KEY = "975e3f10-dc81-4bc4-9e17-3ff07d36f1df";
+const resend = new Resend(process.env.RESEND_API_KEY);
+const TO = "taiga@gildre.com";
+const FROM = "Gildre <noreply@gildre.com>";
 
 export async function POST(req: NextRequest) {
   const data = await req.json();
   const { formType, ...fields } = data;
 
   let subject = "";
-  let emailFields: Record<string, string> = {};
+  let rows: Record<string, string> = {};
 
   switch (formType) {
     case "mentorcode":
       subject = `[Gildre] Mentor Code Signed — ${fields.firstName} ${fields.lastName}`;
-      emailFields = {
+      rows = {
         Name: `${fields.firstName} ${fields.lastName}`,
         Email: fields.email,
         "Date Acknowledged": fields.date,
@@ -23,7 +26,7 @@ export async function POST(req: NextRequest) {
 
     case "referralsignup":
       subject = `[Gildre] Referral Program Sign-Up — ${fields.firstName} ${fields.lastName}`;
-      emailFields = {
+      rows = {
         Name: `${fields.firstName} ${fields.lastName}`,
         Email: fields.email,
         "Newsletter Opt-In": fields.newsletter,
@@ -33,7 +36,7 @@ export async function POST(req: NextRequest) {
 
     case "referral":
       subject = `[Gildre] New Referral — ${fields.refFirstName} ${fields.refLastName} via ${fields.yourFirstName} ${fields.yourLastName}`;
-      emailFields = {
+      rows = {
         "Referred Name": `${fields.refFirstName} ${fields.refLastName}`,
         "Referred Email": fields.refEmail,
         "Referred LinkedIn": fields.refLinkedIn,
@@ -45,7 +48,7 @@ export async function POST(req: NextRequest) {
 
     case "referralagreement":
       subject = `[Gildre] Referral Agreement Signed — ${fields.firstName} ${fields.lastName}`;
-      emailFields = {
+      rows = {
         Name: `${fields.firstName} ${fields.lastName}`,
         Email: fields.email,
         "Date Acknowledged": fields.date,
@@ -56,7 +59,7 @@ export async function POST(req: NextRequest) {
 
     case "contact":
       subject = `[Gildre Contact] ${fields.subject} — ${fields.firstName} ${fields.lastName}`;
-      emailFields = {
+      rows = {
         Name: `${fields.firstName} ${fields.lastName}`,
         Email: fields.email,
         Subject: fields.subject,
@@ -69,24 +72,24 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Unknown form type" }, { status: 400 });
   }
 
-  const res = await fetch("https://api.web3forms.com/submit", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      access_key: WEB3FORMS_KEY,
-      subject,
-      from_name: "Gildre Website",
-      ...emailFields,
-    }),
+  const html = `<table style="font-family:sans-serif;font-size:14px;border-collapse:collapse">${
+    Object.entries(rows)
+      .map(([k, v]) => `<tr><td style="padding:6px 16px 6px 0;font-weight:600;vertical-align:top">${k}</td><td style="padding:6px 0">${v ?? ""}</td></tr>`)
+      .join("")
+  }</table>`;
+
+  const { error } = await resend.emails.send({
+    from: FROM,
+    to: TO,
+    subject,
+    html,
   });
 
-  const result = await res.json();
-
-  if (!result.success) {
-    console.error("[submit] Web3Forms error:", result.message);
-    return NextResponse.json({ error: result.message }, { status: 500 });
+  if (error) {
+    console.error("[submit] Resend error:", error);
+    return NextResponse.json({ error: error.message }, { status: 500 });
   }
 
-  console.log("[submit] Email sent via Web3Forms, form:", formType);
+  console.log("[submit] Email sent via Resend, form:", formType);
   return NextResponse.json({ success: true });
 }
