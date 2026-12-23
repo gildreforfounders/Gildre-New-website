@@ -223,17 +223,32 @@ export default function MembersCarousel({
       </div>
 
       {/* Dots */}
-      <div className="mt-6 flex justify-center gap-2 px-6">
-        {members.map((_, i) => (
+      <div className="mt-6 flex justify-center gap-2 px-6" role="tablist" aria-label="Carousel navigation">
+        {members.map((m, i) => (
           <button
             key={i}
+            role="tab"
+            aria-selected={realActive === i}
+            aria-label={`Go to slide ${i + 1}: ${m.name}`}
             onClick={() => goTo(i + n)}
-            className="h-2 rounded-full transition-all duration-300"
+            className="flex items-center justify-center rounded-full transition-all duration-300"
             style={{
-              width: realActive === i ? "1.5rem" : "0.5rem",
-              backgroundColor: realActive === i ? "#C9A96E" : "rgba(255,255,255,0.2)",
+              minWidth: "44px",
+              minHeight: "44px",
+              background: "transparent",
+              border: "none",
+              padding: 0,
             }}
-          />
+          >
+            <span
+              className="block rounded-full transition-all duration-300"
+              style={{
+                height: "0.5rem",
+                width: realActive === i ? "1.5rem" : "0.5rem",
+                backgroundColor: realActive === i ? "#C9A96E" : "rgba(255,255,255,0.2)",
+              }}
+            />
+          </button>
         ))}
       </div>
     </section>

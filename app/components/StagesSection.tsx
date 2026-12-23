@@ -16,7 +16,7 @@ export default function StagesSection() {
         >
           Built for Founders Hitting Their Next Milestone
         </h2>
-        <p className="mx-auto mt-4 max-w-2xl text-center text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.45)" }}>
+        <p className="mx-auto mt-4 max-w-2xl text-center text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
           Build alongside founders solving the same problems as you, at your stage.
         </p>
 
@@ -35,7 +35,7 @@ export default function StagesSection() {
             <h3 className="text-2xl font-bold text-white" style={{ fontFamily: "var(--font-fraunces)" }}>
               Validate &amp; Launch
             </h3>
-            <p className="mt-1 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.35)" }}>&lt;$500K ARR</p>
+            <p className="mt-1 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.65)" }}>&lt;$500K ARR</p>
             <p className="mt-4 text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.55)" }}>
               You&rsquo;re actively building your MVP, acquiring early customers, and looking for Product-Market Fit. Gildre connects you with founders who&rsquo;ve been in your exact seat and members who help you move faster.
             </p>
@@ -59,7 +59,7 @@ export default function StagesSection() {
             <h3 className="text-2xl font-bold text-white" style={{ fontFamily: "var(--font-fraunces)" }}>
               Scaling Operations
             </h3>
-            <p className="mt-1 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.35)" }}>&lt;$5M ARR</p>
+            <p className="mt-1 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.65)" }}>&lt;$5M ARR</p>
             <p className="mt-4 text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.55)" }}>
               You have steady revenue and customers, but growth is hitting bottlenecks. You need to accelerate revenue while building systems, hiring, and fundraising. Gildre gives you the operators and advisors to break through.
             </p>
@@ -83,7 +83,7 @@ export default function StagesSection() {
             <h3 className="text-2xl font-bold text-white" style={{ fontFamily: "var(--font-fraunces)" }}>
               Lead &amp; Compound
             </h3>
-            <p className="mt-1 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.35)" }}>$5M+ ARR</p>
+            <p className="mt-1 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.65)" }}>$5M+ ARR</p>
             <p className="mt-4 text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.55)" }}>
               You&rsquo;ve proven the model. Now the decisions get harder and the stakes get higher. Gildre connects you with senior operators and investors who&rsquo;ve led companies through this exact inflection point.
             </p>

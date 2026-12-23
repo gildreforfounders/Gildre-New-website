@@ -101,7 +101,7 @@ export default function HowItWorks() {
         >
           Engineered for Your Stage. Tailored for Action.
         </h2>
-        <p className="mx-auto mt-4 max-w-xl text-center text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.42)" }}>
+        <p className="mx-auto mt-4 max-w-xl text-center text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
           We built Gildre to be the community we wished existed when we were building. Here&rsquo;s how it works.
         </p>
 
@@ -121,13 +121,13 @@ export default function HowItWorks() {
                     }
                   : {
                       backgroundColor: "rgba(255,255,255,0.04)",
-                      color: "rgba(255,255,255,0.45)",
+                      color: "rgba(255,255,255,0.65)",
                       border: "1px solid rgba(255,255,255,0.07)",
                     }
               }
             >
               {t.label}
-              <span className="ml-2 text-[0.65rem] font-normal opacity-60">
+              <span className="ml-2 text-[0.65rem] font-normal opacity-80">
                 {t.price}
               </span>
             </button>
@@ -161,7 +161,7 @@ export default function HowItWorks() {
               >
                 {step.title}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.45)" }}>
+              <p className="mt-3 text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
                 {step.body}
               </p>
               <span

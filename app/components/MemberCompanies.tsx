@@ -67,7 +67,7 @@ export default function MemberCompanies() {
                   )}
                   <span
                     className="text-[0.6rem] font-semibold uppercase tracking-widest"
-                    style={{ color: "rgba(255,255,255,0.35)" }}
+                    style={{ color: "rgba(255,255,255,0.65)" }}
                   >
                     {m.role}
                   </span>

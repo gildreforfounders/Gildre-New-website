@@ -94,7 +94,7 @@ export default function PricingSection() {
         >
           Gildre Membership
         </h2>
-        <p className="mx-auto mt-4 max-w-lg text-center text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.45)" }}>
+        <p className="mx-auto mt-4 max-w-lg text-center text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
           Choose the tier that fits your stage. Upgrade anytime as you grow.
         </p>
 

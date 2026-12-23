@@ -320,7 +320,7 @@ export default function CommunityMap() {
             <p className="text-2xl font-bold" style={{ fontFamily: "var(--font-fraunces)", color: "#C9A96E" }}>
               {s.value}
             </p>
-            <p className="text-xs uppercase tracking-widest text-white/40">{s.label}</p>
+            <p className="text-xs uppercase tracking-widest text-white/65">{s.label}</p>
           </div>
         ))}
       </div>

@@ -121,7 +121,7 @@ export default function HeroSection() {
         animate={{ opacity: 1 }}
         transition={{ delay: 1.2, duration: 0.6 }}
       >
-        <span className="text-[0.6rem] font-semibold uppercase tracking-[0.2em] text-white/35">Scroll</span>
+        <span className="text-[0.6rem] font-semibold uppercase tracking-[0.2em] text-white/65">Scroll</span>
         <motion.div
           animate={{ y: [0, 5, 0] }}
           transition={{ duration: 1.4, repeat: Infinity, ease: "easeInOut" }}
