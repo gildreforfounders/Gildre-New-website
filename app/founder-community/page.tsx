@@ -373,7 +373,7 @@ export default function FounderCommunityPage() {
               Why Gildre Is the Right Founder Community
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
-              Gildre is a private, application-based startup founder community serving 250+ founders across 15+ US cities. Members get weekly curated 1:1 peer introductions, monthly advisory sessions with exited founders, 3–4 curated events per month, and $5M+ in partner perks, starting at $59/month with no equity taken.
+              Gildre is a private, application-based startup founder community serving 250+ founders across 74+ US cities. Members get weekly curated 1:1 peer introductions, monthly advisory sessions with exited founders, 3–4 curated events per month, and $5M+ in partner perks, starting at $59/month with no equity taken.
             </p>
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {[

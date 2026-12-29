@@ -69,7 +69,7 @@ export default function ClosingCTA() {
 
         {/* Trust signal */}
         <p className="mt-8 text-xs" style={{ color: "rgba(255,255,255,0.22)" }}>
-          250+ founders · 15+ cities · Curated community
+          250+ founders · 74+ cities · Curated community
         </p>
       </motion.div>
     </section>

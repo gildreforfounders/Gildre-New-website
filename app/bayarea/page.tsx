@@ -220,7 +220,7 @@ export default function BayAreaPage() {
       {/* ── Stats Bar ────────────────────────────────────────────────── */}
       <section className="px-6 py-10" style={{ backgroundColor: "#080e1a", borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
         <div className="mx-auto max-w-4xl grid grid-cols-2 gap-6 sm:grid-cols-4">
-          {[{ value: "250+", label: "Active Members" }, { value: "$2.4B+", label: "Member Valuations" }, { value: "Weekly", label: "Curated Intros" }, { value: "15+", label: "Cities Represented" }].map((s) => (
+          {[{ value: "250+", label: "Active Members" }, { value: "$2.4B+", label: "Member Valuations" }, { value: "Weekly", label: "Curated Intros" }, { value: "74+", label: "Cities Represented" }].map((s) => (
             <div key={s.label} className="text-center">
               <p className="text-3xl font-bold" style={{ fontFamily: "var(--font-fraunces)", color: "#C9A96E" }}>{s.value}</p>
               <p className="mt-1 text-xs uppercase tracking-widest" style={{ color: "rgba(255,255,255,0.4)" }}>{s.label}</p>

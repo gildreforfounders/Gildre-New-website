@@ -6,7 +6,7 @@ const stats = [
   { value: 250, suffix: "+", label: "Active Members" },
   { value: 50, suffix: "+", label: "Members with Exits" },
   { value: 5, prefix: "$", suffix: "M+", label: "Partner Perks" },
-  { value: 15, suffix: "+", label: "Cities" },
+  { value: 74, suffix: "+", label: "Cities" },
   { value: 100, suffix: "+", label: "Annual Events" },
   { value: 500, suffix: "+", label: "Partner Network" },
 ];

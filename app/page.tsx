@@ -243,7 +243,7 @@ const faqSchema = {
       "name": "What is Gildre?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gildre is a private startup founder community offering curated 1:1 mentorship, peer introductions, and expert-led programming for founders from pre-revenue to $5M+ ARR. Gildre does not take equity; it is a membership-based community, not an accelerator. Members get matched with exited founders, connected with stage-matched peers, and given access to 100+ annual events across 15+ US cities."
+        "text": "Gildre is a private startup founder community offering curated 1:1 mentorship, peer introductions, and expert-led programming for founders from pre-revenue to $5M+ ARR. Gildre does not take equity; it is a membership-based community, not an accelerator. Members get matched with exited founders, connected with stage-matched peers, and given access to 100+ annual events across 74+ US cities."
       }
     },
     {
@@ -299,7 +299,7 @@ const faqSchema = {
       "name": "What cities does Gildre operate in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gildre has active founder communities in 15+ US cities including Boston, New York City, San Francisco Bay Area, Los Angeles, Austin, Chicago, Seattle, and Tampa. Virtual membership is available worldwide. In-person events for Gold and Platinum members include founder dinners, Match House networking events with tech-powered matching and automated follow-ups, team building experiences like escape rooms, co-hosted startup events, BBQs, and investor office hours."
+        "text": "Gildre has active founder communities in 74+ US cities including Boston, New York City, San Francisco Bay Area, Los Angeles, Austin, Chicago, Seattle, and Tampa. Virtual membership is available worldwide. In-person events for Gold and Platinum members include founder dinners, Match House networking events with tech-powered matching and automated follow-ups, team building experiences like escape rooms, co-hosted startup events, BBQs, and investor office hours."
       }
     },
     {

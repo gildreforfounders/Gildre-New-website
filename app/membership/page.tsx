@@ -588,7 +588,7 @@ export default function MembershipPage() {
             {[
               { value: "250+", label: "Active Members" },
               { value: "95%", label: "Member Satisfaction" },
-              { value: "15+", label: "In-Person Cities" },
+              { value: "74+", label: "In-Person Cities" },
               { value: "$5M+", label: "in Partner Perks" },
             ].map((s) => (
               <div

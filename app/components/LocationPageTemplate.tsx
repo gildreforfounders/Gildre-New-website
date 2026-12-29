@@ -17,7 +17,7 @@ export type LocationData = {
 
 const stats = [
   { value: "250+", label: "Active Members" },
-  { value: "15+", label: "Cities Represented" },
+  { value: "74+", label: "Cities Represented" },
   { value: "3", label: "Membership Tiers" },
   { value: "Weekly", label: "Curated Events" },
 ];

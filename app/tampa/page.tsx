@@ -283,7 +283,7 @@ export default function TampaPage() {
             { value: "250+", label: "Active Members" },
             { value: "$2.4B+", label: "Member Valuations" },
             { value: "Weekly", label: "Curated Intros" },
-            { value: "15+", label: "Cities Represented" },
+            { value: "74+", label: "Cities Represented" },
           ].map((s) => (
             <div key={s.label} className="text-center">
               <p className="text-3xl font-bold" style={{ fontFamily: "var(--font-fraunces)", color: "#C9A96E" }}>
