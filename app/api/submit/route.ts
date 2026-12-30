@@ -68,6 +68,15 @@ export async function POST(req: NextRequest) {
       };
       break;
 
+    case "podcast_newsletter":
+      subject = `[Gildre Podcast] Newsletter Sign-Up — ${fields.email}`;
+      rows = {
+        Email: fields.email,
+        Source: "Start to Scale Podcast Page",
+        Submitted: fields.timestamp,
+      };
+      break;
+
     default:
       return NextResponse.json({ error: "Unknown form type" }, { status: 400 });
   }
